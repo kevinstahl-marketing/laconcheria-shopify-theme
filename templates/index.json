@@ -107,39 +107,39 @@
     "kevin_concha_showcase_9VwDqg": {
       "type": "kevin-concha-showcase",
       "blocks": {
-        "product_fHX7Ma": {
+        "product_reTDer": {
           "type": "product",
           "settings": {
-            "product": "pumpkin-conchas-fall-edition-9-pack-🎃",
-            "manual_title": "Pumpkin Mini Conchas",
-            "manual_description": "Our classic mini conchas dressed up in adorable pumpkin designs for fall. Comes in a pack of 9 conchitas.",
+            "product": "oreo-conchas-cookies-cream-9-pack",
+            "manual_title": "Cookies & Cream Mini Conchas",
+            "manual_description": "Fluffy mini conchas packed with the delicious flavor of cookies and cream. Comes in a pack of 9 conchitas.",
             "manual_price": "",
             "manual_link": "",
             "image": "{{ block.settings.product.featured_image }}",
-            "eyebrow": "A FALL FAVORITE",
+            "eyebrow": "A COOKIE LOVER'S DREAM",
             "show_price": true,
             "show_learn_more": true,
             "link_label": "",
-            "image_scale": 110,
-            "image_rotation": -8,
-            "image_hover_rotation": 7,
+            "image_scale": 105,
+            "image_rotation": -12,
+            "image_hover_rotation": 3,
             "image_offset_y": -25,
-            "image_offset_x": -70,
+            "image_offset_x": -30,
             "image_size_adjust_large": 15,
-            "image_offset_x_large": 70,
+            "image_offset_x_large": 60,
             "image_offset_y_large": 30,
             "image_size_adjust_desktop": 0,
             "image_offset_x_desktop": 45,
             "image_offset_y_desktop": 0,
             "image_size_adjust_tablet": 0,
-            "image_offset_x_tablet": 45,
+            "image_offset_x_tablet": 55,
             "image_offset_y_tablet": 0,
-            "image_size_adjust_phone": 45,
-            "image_offset_x_phone": 25,
+            "image_size_adjust_phone": 65,
+            "image_offset_x_phone": 30,
             "image_offset_y_phone": 0,
-            "accent_color": "#ba531f",
-            "accent_size": 60,
-            "accent_opacity": 25
+            "accent_color": "#a49596",
+            "accent_size": 55,
+            "accent_opacity": 10
           }
         },
         "product_BgNkTY": {
@@ -247,41 +247,6 @@
             "accent_opacity": 10
           }
         },
-        "product_reTDer": {
-          "type": "product",
-          "settings": {
-            "product": "oreo-conchas-cookies-cream-9-pack",
-            "manual_title": "Cookies & Cream Mini Conchas",
-            "manual_description": "Fluffy mini conchas packed with the delicious flavor of cookies and cream. Comes in a pack of 9 conchitas.",
-            "manual_price": "",
-            "manual_link": "",
-            "image": "{{ block.settings.product.featured_image }}",
-            "eyebrow": "A COOKIE LOVER'S DREAM",
-            "show_price": true,
-            "show_learn_more": true,
-            "link_label": "",
-            "image_scale": 105,
-            "image_rotation": -12,
-            "image_hover_rotation": 3,
-            "image_offset_y": -25,
-            "image_offset_x": -30,
-            "image_size_adjust_large": 15,
-            "image_offset_x_large": 60,
-            "image_offset_y_large": 30,
-            "image_size_adjust_desktop": 0,
-            "image_offset_x_desktop": 45,
-            "image_offset_y_desktop": 0,
-            "image_size_adjust_tablet": 0,
-            "image_offset_x_tablet": 55,
-            "image_offset_y_tablet": 0,
-            "image_size_adjust_phone": 65,
-            "image_offset_x_phone": 30,
-            "image_offset_y_phone": 0,
-            "accent_color": "#a49596",
-            "accent_size": 55,
-            "accent_opacity": 10
-          }
-        },
         "product_kiif8K": {
           "type": "product",
           "settings": {
@@ -299,7 +264,7 @@
             "image_rotation": 4,
             "image_hover_rotation": -8,
             "image_offset_y": -15,
-            "image_offset_x": -60,
+            "image_offset_x": 20,
             "image_size_adjust_large": -20,
             "image_offset_x_large": -5,
             "image_offset_y_large": 15,
@@ -319,11 +284,10 @@
         }
       },
       "block_order": [
-        "product_fHX7Ma",
+        "product_reTDer",
         "product_BgNkTY",
         "product_nz87aW",
         "product_wCkX7B",
-        "product_reTDer",
         "product_kiif8K"
       ],
       "custom_css": [
